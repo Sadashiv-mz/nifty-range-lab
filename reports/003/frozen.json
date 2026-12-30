@@ -1,0 +1,68 @@
+{
+  "range": {
+    "mode": "rolling25",
+    "level": "wick",
+    "tol": 0.2,
+    "push": 2.5,
+    "family": "range",
+    "tf": 15,
+    "stop": 1.0,
+    "target": 0.0,
+    "side": "with"
+  },
+  "range_total": {
+    "mode": "rolling25",
+    "level": "wick",
+    "tol": 0.2,
+    "push": 0.0,
+    "family": "range",
+    "tf": 15,
+    "stop": 0.5,
+    "target": 0.0,
+    "side": "against"
+  },
+  "failed": {
+    "mode": "rolling25",
+    "level": "wick",
+    "tol": 0.2,
+    "push": 0.0,
+    "family": "failed",
+    "tf": 15,
+    "stop": 0.5,
+    "target": 6.0,
+    "side": "short"
+  },
+  "failed_total": {
+    "mode": "rolling25",
+    "level": "wick",
+    "tol": 0.2,
+    "push": 0.0,
+    "family": "failed",
+    "tf": 15,
+    "stop": 0.5,
+    "target": 6.0,
+    "side": "short"
+  },
+  "breakout": {
+    "mode": "rolling13",
+    "level": "body",
+    "tol": 0.2,
+    "push": 0.0,
+    "family": "breakout",
+    "tf": 15,
+    "stop": 0.5,
+    "target": 3.0,
+    "side": "both"
+  },
+  "breakout_total": {
+    "mode": "rolling13",
+    "level": "wick",
+    "tol": 0.2,
+    "push": 0.0,
+    "family": "breakout",
+    "tf": 15,
+    "stop": 0.5,
+    "target": 6.0,
+    "side": "both"
+  }
+}
