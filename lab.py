@@ -25,7 +25,7 @@ TARGETS = (1.5,2,3,4,6)
 SIDES = ('both','long','short','with','against')
 
 
-def load(path, test):
+def load(path, test, all_years=False):
     file = path / 'nifty50_1m.csv'
     audit = {'sha256':hashlib.sha256(file.read_bytes()).hexdigest()}
     df = pd.read_csv(file)
@@ -49,7 +49,7 @@ def load(path, test):
                 if i+374<len(v) and date[i+374]==date[i] and
                 np.array_equal(offset[i:i+375],np.arange(375))}
     dates = sorted(raw)
-    start = '2025' if test else '2019'
+    start = '2025' if test and not all_years else '2019'
     eligible = np.array([i for i,d in enumerate(dates) if d>=start and i>=3])
     audit['sessions'] = len(eligible)
     audit['excluded'] = sorted(set(date[date>=start])-set(dates))

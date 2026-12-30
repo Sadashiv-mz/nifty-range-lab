@@ -2,6 +2,14 @@
 
 Research on drawing 15-minute ranges and identifying failed breaks. Offline research only. No order placement.
 
+## Latest study · Nifty 50 spot only
+
+[Full analysis](reports/003/results.md) · [Exact range rules](reports/003/rules.md) · [Calendar](reports/003/calendar.md) · [Charts](reports/003/charts.md) · [Portable HTML](reports/003/nifty-spot.html)
+
+The 6R pair combined short failed breakouts with confirmed breakouts in both directions. It earned +108.76R across 241 simulated index entries. The 2025–2026 slice contributed +10.57R. Without its three largest winners the slice lost 7.43R. These figures do not measure an options account. See [reproduction steps](reports/003/method.md).
+
+## Earlier studies
+
 - [Video guide, five chart frames and test rules](docs/Nifty-range-guide.md)
 - [Interactive example](docs/range-replay.html) (download and open in a browser)
 - [Research log and decisions](RESEARCH.md)

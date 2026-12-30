@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 566" width="1100" height="566" font-family="Arial,sans-serif"><title>Range bounce</title>
+<rect width="1100" height="566" fill="#fdfdfc"/>
+<text x="35.00" y="42.00" fill="#183049" font-size="26" font-weight="700" text-anchor="start">Range bounce   /   2019-05-22   /   Short</text>
+<text x="1060.00" y="42.00" fill="#087960" font-size="26" font-weight="700" text-anchor="end">+2.19R</text>
+<text x="35.00" y="77.00" fill="#52687a" font-size="17" font-weight="400" text-anchor="start">Nifty 50 spot    ·    25 bars    ·    wick boundaries    ·    frozen at 13:15 IST    ·    3 floor visits, 2 ceiling visits</text>
+<rect x="42.00" y="162.47" width="692.65" height="272.53" fill="#e3effe"/>
+<line x1="42.00" y1="435.00" x2="734.65" y2="435.00" stroke="#2054ab" stroke-width="1.8" stroke-dasharray="none"/>
+<line x1="734.65" y1="435.00" x2="984.00" y2="435.00" stroke="#2054ab" stroke-width="1.3" stroke-dasharray="5 4"/>
+<text x="1064.00" y="440.00" fill="#2054ab" font-size="15" font-weight="400" text-anchor="end">11,682.40</text>
+<line x1="42.00" y1="162.47" x2="734.65" y2="162.47" stroke="#2054ab" stroke-width="1.8" stroke-dasharray="none"/>
+<line x1="734.65" y1="162.47" x2="984.00" y2="162.47" stroke="#2054ab" stroke-width="1.3" stroke-dasharray="5 4"/>
+<text x="1064.00" y="167.47" fill="#2054ab" font-size="15" font-weight="400" text-anchor="end">11,777.00</text>
+<line x1="734.65" y1="121.00" x2="734.65" y2="454.00" stroke="#2054ab" stroke-width="1.2" stroke-dasharray="4 5"/>
+<text x="388.32" y="114.00" fill="#2054ab" font-size="15" font-weight="700" text-anchor="middle">Box formation</text>
+<line x1="55.85" y1="171.69" x2="55.85" y2="241.98" stroke="#bc4432" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="47.54" y="206.26" width="16.62" height="4.32" fill="#bc4432"/>
+<line x1="83.56" y1="190.42" x2="83.56" y2="310.83" stroke="#bc4432" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="75.25" y="212.31" width="16.62" height="23.91" fill="#bc4432"/>
+<line x1="111.26" y1="162.47" x2="111.26" y2="238.81" stroke="#087960" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="102.95" y="195.89" width="16.62" height="41.20" fill="#087960"/>
+<line x1="138.97" y1="178.03" x2="138.97" y2="297.29" stroke="#bc4432" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="130.66" y="196.75" width="16.62" height="94.49" fill="#bc4432"/>
+<line x1="166.68" y1="230.17" x2="166.68" y2="321.49" stroke="#087960" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="158.36" y="271.08" width="16.62" height="21.03" fill="#087960"/>
+<line x1="194.38" y1="267.62" x2="194.38" y2="384.30" stroke="#bc4432" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="186.07" y="268.49" width="16.62" height="70.29" fill="#bc4432"/>
+<line x1="222.09" y1="328.12" x2="222.09" y2="433.85" stroke="#bc4432" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="213.78" y="336.47" width="16.62" height="88.15" fill="#bc4432"/>
+<line x1="249.79" y1="331.87" x2="249.79" y2="426.07" stroke="#087960" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="241.48" y="366.44" width="16.62" height="59.63" fill="#087960"/>
+<line x1="277.50" y1="321.21" x2="277.50" y2="367.59" stroke="#087960" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="269.19" y="348.86" width="16.62" height="14.69" fill="#087960"/>
+<line x1="305.21" y1="229.02" x2="305.21" y2="435.00" stroke="#087960" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="296.89" y="258.12" width="16.62" height="45.52" fill="#087960"/>
+<line x1="332.91" y1="250.62" x2="332.91" y2="348.00" stroke="#bc4432" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="324.60" y="256.96" width="16.62" height="61.94" fill="#bc4432"/>
+<line x1="360.62" y1="303.63" x2="360.62" y2="381.70" stroke="#bc4432" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="352.31" y="319.48" width="16.62" height="6.34" fill="#bc4432"/>
+<line x1="388.32" y1="303.34" x2="388.32" y2="374.79" stroke="#087960" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="380.01" y="304.79" width="16.62" height="21.61" fill="#087960"/>
+<line x1="416.03" y1="244.29" x2="416.03" y2="303.63" stroke="#087960" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="407.72" y="247.46" width="16.62" height="55.60" fill="#087960"/>
+<line x1="443.74" y1="209.43" x2="443.74" y2="272.52" stroke="#087960" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="435.42" y="240.25" width="16.62" height="9.22" fill="#087960"/>
+<line x1="471.44" y1="232.19" x2="471.44" y2="296.43" stroke="#bc4432" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="463.13" y="240.83" width="16.62" height="21.61" fill="#bc4432"/>
+<line x1="499.15" y1="258.98" x2="499.15" y2="329.85" stroke="#bc4432" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="490.84" y="262.44" width="16.62" height="54.74" fill="#bc4432"/>
+<line x1="526.85" y1="297.87" x2="526.85" y2="345.41" stroke="#087960" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="518.54" y="307.95" width="16.62" height="9.22" fill="#087960"/>
+<line x1="554.56" y1="274.25" x2="554.56" y2="331.87" stroke="#bc4432" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="546.25" y="306.23" width="16.62" height="21.32" fill="#bc4432"/>
+<line x1="582.26" y1="301.33" x2="582.26" y2="333.88" stroke="#bc4432" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="573.95" y="326.68" width="16.62" height="1.60" fill="#bc4432"/>
+<line x1="609.97" y1="294.41" x2="609.97" y2="346.27" stroke="#087960" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="601.66" y="308.82" width="16.62" height="17.86" fill="#087960"/>
+<line x1="637.68" y1="290.67" x2="637.68" y2="337.63" stroke="#bc4432" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="629.36" y="308.82" width="16.62" height="8.64" fill="#bc4432"/>
+<line x1="665.38" y1="319.19" x2="665.38" y2="397.84" stroke="#bc4432" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="657.07" y="319.19" width="16.62" height="45.81" fill="#bc4432"/>
+<line x1="693.09" y1="337.63" x2="693.09" y2="395.24" stroke="#087960" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="684.78" y="350.59" width="16.62" height="12.96" fill="#087960"/>
+<line x1="720.79" y1="302.19" x2="720.79" y2="353.47" stroke="#087960" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="712.48" y="328.41" width="16.62" height="23.62" fill="#087960"/>
+<line x1="748.50" y1="274.25" x2="748.50" y2="331.58" stroke="#087960" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="740.19" y="274.25" width="16.62" height="55.31" fill="#087960"/>
+<line x1="776.21" y1="247.17" x2="776.21" y2="310.83" stroke="#bc4432" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="767.89" y="274.25" width="16.62" height="10.08" fill="#bc4432"/>
+<line x1="803.91" y1="182.06" x2="803.91" y2="285.48" stroke="#087960" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="795.60" y="199.92" width="16.62" height="85.56" fill="#087960"/>
+<line x1="831.62" y1="140.00" x2="831.62" y2="203.38" stroke="#087960" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="823.31" y="185.81" width="16.62" height="15.56" fill="#087960"/>
+<line x1="859.32" y1="174.57" x2="859.32" y2="295.57" stroke="#bc4432" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="851.01" y="183.21" width="16.62" height="95.36" fill="#bc4432"/>
+<line x1="887.03" y1="248.90" x2="887.03" y2="360.39" stroke="#bc4432" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="878.72" y="279.15" width="16.62" height="48.69" fill="#bc4432"/>
+<line x1="914.74" y1="254.66" x2="914.74" y2="350.30" stroke="#087960" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="906.42" y="280.59" width="16.62" height="45.52" fill="#087960"/>
+<line x1="942.44" y1="258.98" x2="942.44" y2="309.97" stroke="#087960" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="934.13" y="274.25" width="16.62" height="4.03" fill="#087960"/>
+<line x1="970.15" y1="213.75" x2="970.15" y2="305.65" stroke="#087960" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="961.84" y="222.10" width="16.62" height="54.16" fill="#087960"/>
+<line x1="291.35" y1="123.00" x2="291.35" y2="455.00" stroke="#7c8890" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="291.35" y="480.00" fill="#52687a" font-size="15" font-weight="400" text-anchor="middle">Open</text>
+<line x1="819.61" y1="123.00" x2="819.61" y2="451.00" stroke="#6940a1" stroke-width="2" stroke-dasharray="4 4"/>
+<line x1="965.53" y1="123.00" x2="965.53" y2="451.00" stroke="#183049" stroke-width="1.5" stroke-dasharray="2 4"/>
+<text x="819.61" y="114.00" fill="#6940a1" font-size="15" font-weight="700" text-anchor="middle">Entry</text>
+<text x="965.53" y="480.00" fill="#183049" font-size="15" font-weight="700" text-anchor="middle">Exit</text>
+<line x1="35.00" y1="497.00" x2="1065.00" y2="497.00" stroke="#d6dfe6" stroke-width="1" stroke-dasharray="none"/>
+<text x="35.00" y="534.00" fill="#183049" font-size="17" font-weight="400" text-anchor="start">Entry 14:01 at 11,777.00    ·    Initial risk 20.68 points    ·    Exit 15:20 (time)    ·    Move +45.30 points</text>
+</svg>

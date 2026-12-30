@@ -15,3 +15,9 @@ For every subsequent study, record the question, parameters, dates, counts, evid
 [Study 002](reports/002/results.md) kept the same data, evaluation times, 13-candle pause and three confirmed visits. Dropping the push and midpoint filter on the preceding four candles produced 60 boxes and 10 entries. Fourteen boxes formed too late for an entry. Allowing the pause to start at the open produced 69 boxes and 12 entries. These counts do not include a return analysis.
 
 **Next question.** Can a move measured relative to recent volatility identify a strong push without requiring it to be twice the width of the subsequent pause? Assess this separately from carrying boxes into the next session. Record the gap and expiry rules before evaluating any overnight variant. Keep the 2025–2026 strategy results reserved.
+
+## 003 - Index-only selection and chronological check
+
+The [spot study](reports/003/results.md) covers all six requested investigations. Only Nifty 50 index candles enter this run. Freeze commit 5916464 records the selections and [evaluation plan](reports/003/plan.md). The ₹60 round trip applies to a separate one-lot options execution question. No rupee fee was converted into spot points.
+
+Across 1,969 complete dates, 25,893 active configurations and three frozen mixes, the 6R pair generated 241 entries, +108.76R and 11.64R drawdown. Three winners controlled the sign of the final two years. The separate annual reselection exercise earned +34.92R across five years. A 3R target was less dependent on large winners recently. That comparison was exploratory. Preserve the original pair and compare the two targets prospectively, without selecting on the same years again.
