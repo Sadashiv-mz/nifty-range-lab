@@ -37,3 +37,9 @@ Across 1,969 complete dates, 25,893 active configurations and three frozen mixes
 ## 007 - Returning to the midpoint
 
 [Study 007](reports/007/results.md) independently tested 274 failed breaks of 25-bar ranges in both directions over 2019–26. At the centre the strategy earned +31.73R with 9.82R drawdown, versus +44.83R and 14.48R at the opposite edge. Waiting for the far edge lost money on longs. Keep this sample separate from study 006 and compare both exits on future data. [Interactive examples](reports/007/mean-reversion.html)
+
+## 008 - Combining the setups without duplicate entries
+
+[Study 008](reports/008/results.md) froze the comparison in 9201326. Across 1,969 Nifty spot sessions in 2019–26, 94 breakout and 274 reversion candidates overlapped on ten days. The first eligible signal rule with opposite ties skipped produced 355 entries, +88.11R, 49.01% wins and 11.08R drawdown. [Chart and execution sensitivity](reports/008/comparison.svg)
+
+The previous dynamic rules plus failed-floor longs gave +114.68R, 50.00% wins and 11.49R drawdown. The extra 2.89R on 119 additional entries reverses under two points of assumed friction per trade. These years were already studied. Keep the previous strategy as the benchmark for future observation and evaluate execution using actual option prices separately.

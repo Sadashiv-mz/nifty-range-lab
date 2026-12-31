@@ -1,0 +1,16 @@
+strategy	reference	period	change_R	low	high
+primary	breakout	full	44.8689414	-0.7109668	90.5165485
+primary	breakout	early	35.9772624	-3.1007577	74.7212297
+primary	breakout	later	8.8916791	-16.3404482	33.6937168
+primary	reversion	full	36.2739189	4.7547257	72.8571661
+primary	reversion	early	26.9143923	-1.7164916	59.1592766
+primary	reversion	later	9.3595266	-3.6879450	26.7782076
+primary	prior_dynamic	full	-23.6812868	-56.3109745	9.2872152
+primary	prior_dynamic	early	-25.9123489	-54.3784288	1.7323716
+primary	prior_dynamic	later	2.2310621	-13.4966716	17.8851755
+strict	primary	full	2.0262310	-9.3329358	16.0020107
+strict	primary	early	3.2545772	-6.3590965	16.6305675
+strict	primary	later	-1.2283463	-6.3641448	4.1880769
+add_floor	prior_dynamic	full	2.8879459	-21.6467874	27.6152825
+add_floor	prior_dynamic	early	-0.4189128	-22.1232292	20.4412979
+add_floor	prior_dynamic	later	3.3068586	-8.0663754	14.4671708

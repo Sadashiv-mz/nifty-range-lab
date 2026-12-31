@@ -2,7 +2,11 @@
 
 Research on drawing 15-minute ranges and identifying failed breaks. Offline research only. No order placement.
 
-## Latest studies · Exit targets and range mean reversion
+## Latest study · Breakout or mean reversion?
+
+[Study 008](reports/008/results.md) combines confirmed breaks with failed breaks under a one-trade-per-day limit. The main rule earned +88.11R on 355 entries. Keeping the earlier dynamic exits and adding failed floors earned +114.68R on 360 entries. Its 2.89R advantage over the earlier strategy disappeared with 0.88 index points of assumed friction per round trip. [Chart](reports/008/comparison.svg) · [Overlaps](reports/008/overlaps.tsv) · [Monthly results](reports/008/months.tsv)
+
+## Studies 006 and 007 · Exit targets and range mean reversion
 
 [Study 006](reports/006/results.md) compares 11 pre-entry conditions on the same 241 index entries. Fixed 6R led during training. A follow-up rule for failed breaks improved on fixed 6R shorts by 3.03R in hindsight and needs new data.
 
