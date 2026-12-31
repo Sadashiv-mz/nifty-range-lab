@@ -29,3 +29,11 @@ Across 1,969 complete dates, 25,893 active configurations and three frozen mixes
 ## 005 - What changed with 2R longs and 6R shorts?
 
 [Study 005](reports/005/results.md) isolates the 6R short row from study 004. It returned +96.92R on 241 entries over 2019–26. Seven shorts that won at 3R became losses. Lowering longs from 6R to 2R cost 11.84R without increasing the number of wins. Keep both short targets for comparison on future sessions because the advantage reversed in 2025–26.
+
+## 006 - Conditions known before entry
+
+[Study 006](reports/006/results.md) used the 241 frozen 2019–26 spot trades. The plan in 4b9a3a2 tested 11 questions with both target assignments. Fixed 6R beat the candidate switches in 2019–24, then trailed 3R in 2025–26. With longs fixed at 2R, annual selection in 2022–26 returned +48.67R versus +61.49R with fixed 6R shorts. A later idea using both setup and pre-box direction returned +99.95R over eight years versus +96.92R. This comparison uses previously inspected data. Freeze the new idea for future observation.
+
+## 007 - Returning to the midpoint
+
+[Study 007](reports/007/results.md) independently tested 274 failed breaks of 25-bar ranges in both directions over 2019–26. At the centre the strategy earned +31.73R with 9.82R drawdown, versus +44.83R and 14.48R at the opposite edge. Waiting for the far edge lost money on longs. Keep this sample separate from study 006 and compare both exits on future data. [Interactive examples](reports/007/mean-reversion.html)

@@ -1,0 +1,11 @@
+mode	year	trained_through	training_n	rule
+short	2022	2021	66	push_aligned_yes6
+short	2023	2022	83	push_aligned_yes6
+short	2024	2023	108	fixed6
+short	2025	2024	130	fixed6
+short	2026	2025	164	fixed6
+all	2022	2021	88	push_aligned_yes6
+all	2023	2022	111	push_aligned_yes6
+all	2024	2023	141	fixed6
+all	2025	2024	169	fixed6
+all	2026	2025	208	fixed6

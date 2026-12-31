@@ -2,7 +2,13 @@
 
 Research on drawing 15-minute ranges and identifying failed breaks. Offline research only. No order placement.
 
-## Latest study · 2R longs and 6R shorts
+## Latest studies · Exit targets and range mean reversion
+
+[Study 006](reports/006/results.md) compares 11 pre-entry conditions on the same 241 index entries. Fixed 6R led during training. A follow-up rule for failed breaks improved on fixed 6R shorts by 3.03R in hindsight and needs new data.
+
+[Study 007](reports/007/results.md) explains how to trade a rejection back into a range. Over 274 separate simulations, the midpoint exit won more frequently and the opposite edge earned more total R. [Interactive lesson](reports/007/mean-reversion.html) (download and open locally)
+
+## Study 005 · 2R longs and 6R shorts
 
 [Study 005](reports/005/results.md) returned +96.92R across 241 Nifty 50 spot entries. Extending shorts from 3R to 6R added 11.49R overall but cost 6.16R in 2025–26. [Monthly results](reports/005/months.tsv)
 
