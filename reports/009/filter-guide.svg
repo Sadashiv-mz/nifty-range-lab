@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 504" width="920" height="504" role="img" aria-labelledby="title description">
+<title id="title">Two alternative checks before a failed-floor long</title>
+<desc id="description">Check the move before the range or the body of the return candle. The range runs from 25,000 to 25,100. The move before it is down. The signal sweeps below 25,000 and closes back inside above its open. Each rule was tested separately.</desc>
+<rect width="920" height="504" rx="10" fill="#f8fafc"/>
+<g font-family="Arial,sans-serif" fill="#163348">
+<text x="28" y="37" font-size="23" font-weight="700">Which candles count?</text>
+<text x="28" y="63" font-size="15">Illustration only · 15-minute Nifty spot bars · Each filter was tested separately</text>
+<rect x="25" y="91" width="205" height="307" rx="8" fill="#e6eefb"/>
+<rect x="240" y="91" width="386" height="307" rx="8" fill="#ffffff"/>
+<rect x="636" y="91" width="259" height="307" rx="8" fill="#e1f5ef"/>
+<g font-weight="700" font-size="16">
+<text x="42" y="119">A · Before the box</text>
+<text x="257" y="119">Frozen 25-bar range</text>
+<text x="652" y="119">B · Return candle</text>
+</g>
+<g font-size="14">
+<text x="42" y="141">Four completed bars</text>
+<text x="257" y="141">Condensed for clarity</text>
+<text x="652" y="141">First close back inside</text>
+</g>
+<g fill="none" stroke="#496077">
+<path d="M249 189H883 M249 323H883" stroke-width="1.6"/>
+<path d="M249 256H883" stroke-dasharray="5 6"/>
+</g>
+<g stroke="#9e443b" stroke-width="2" fill="#bd574d">
+<path d="M61 165V221 M107 191V243 M198 204V287"/>
+<rect x="50" y="175" width="22" height="28"/>
+<rect x="96" y="201" width="22" height="32"/>
+<rect x="187" y="217" width="22" height="55"/>
+</g>
+<g stroke="#006e62" stroke-width="2" fill="#168576">
+<path d="M152 200V254 M699 272V363"/>
+<rect x="141" y="217" width="22" height="16"/>
+<rect x="681" y="285" width="36" height="24"/>
+</g>
+<path d="M249 272L276 318L305 245L338 189L367 231L397 323L433 259L466 201L503 271L541 319L576 242L613 310" stroke="#426eb0" fill="none" stroke-width="2.8" stroke-linejoin="round"/>
+<g font-size="14">
+<text x="80" y="179">Open 25,110</text>
+<text x="42" y="290">Close 25,038</text>
+<text x="42" y="353" fill="#204f8b" font-weight="700">Fourth close ≤</text>
+<text x="42" y="373" fill="#204f8b" font-weight="700">first open</text>
+<text x="751" y="181">High 25,100</text>
+<text x="751" y="248">Mid 25,050</text>
+<text x="733" y="288" fill="#005950" font-weight="700">Close 25,028</text>
+<text x="733" y="311">Open 25,010</text>
+<text x="751" y="342">Floor 25,000</text>
+<text x="727" y="369">Low 24,970</text>
+<text x="260" y="361">The signal candle is outside the original</text>
+<text x="260" y="381">25 bars. Keep the old floor fixed.</text>
+</g>
+<text x="28" y="435" font-size="16" font-weight="700">Here, both checks pass independently. The next open must still be inside the lower half.</text>
+<text x="28" y="464" font-size="15">A uses the move before the box. B requires the return candle to close above its own open.</text>
+<text x="28" y="486" font-size="14">The midpoint is the target. No combined A-and-B rule was evaluated.</text>
+</g>
+</svg>

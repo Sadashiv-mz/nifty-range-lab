@@ -2,7 +2,11 @@
 
 Research on drawing 15-minute ranges and identifying failed breaks. Offline research only. No order placement.
 
-## Latest study · Breakout or mean reversion?
+## Latest study · Failed ceiling shorts and failed floor filters
+
+[Study 009](reports/009/results.md) found that 82 pre-noon shorts accounted for +66.01R of the +69.15R from failed ceilings. Among long filters, a bullish return candle led in training but lagged unfiltered entries in 2025–26. [Filter diagram](reports/009/filter-guide.svg) · [All comparisons](reports/009/comparison.tsv) · [Monthly results](reports/009/months.tsv)
+
+## Study 008 · Breakout or mean reversion?
 
 [Study 008](reports/008/results.md) combines confirmed breaks with failed breaks under a one-trade-per-day limit. The main rule earned +88.11R on 355 entries. Keeping the earlier dynamic exits and adding failed floors earned +114.68R on 360 entries. Its 2.89R advantage over the earlier strategy disappeared with 0.88 index points of assumed friction per round trip. [Chart](reports/008/comparison.svg) · [Overlaps](reports/008/overlaps.tsv) · [Monthly results](reports/008/months.tsv)
 

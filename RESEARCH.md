@@ -43,3 +43,9 @@ Across 1,969 complete dates, 25,893 active configurations and three frozen mixes
 [Study 008](reports/008/results.md) froze the comparison in 9201326. Across 1,969 Nifty spot sessions in 2019–26, 94 breakout and 274 reversion candidates overlapped on ten days. The first eligible signal rule with opposite ties skipped produced 355 entries, +88.11R, 49.01% wins and 11.08R drawdown. [Chart and execution sensitivity](reports/008/comparison.svg)
 
 The previous dynamic rules plus failed-floor longs gave +114.68R, 50.00% wins and 11.49R drawdown. The extra 2.89R on 119 additional entries reverses under two points of assumed friction per trade. These years were already studied. Keep the previous strategy as the benchmark for future observation and evaluate execution using actual option prices separately.
+
+## 009 - Why ceiling shorts contributed more and how to screen floors
+
+[Study 009](reports/009/results.md) followed the plan frozen at 79b09cc. The 149 accepted ceiling shorts won 44.30% but their winners averaged +2.21R. Pre-noon entries earned +66.01R. A follow-up comparison limited all shorts to 30 minutes and found a smaller morning advantage. These are descriptive results.
+
+Across 2019–26 the bullish return candle filter earned +124.69R, won 52.68% and drew down 13.64R. It lagged all floors by 3.04R in 2025–26. A flat/down pre-box move earned +124.56R with 11.28R drawdown. These alternatives need fresh data and separate observation against both baselines. [Pre-entry checks](reports/009/filter-guide.svg)
