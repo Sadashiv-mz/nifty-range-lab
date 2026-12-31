@@ -21,3 +21,7 @@ For every subsequent study, record the question, parameters, dates, counts, evid
 The [spot study](reports/003/results.md) covers all six requested investigations. Only Nifty 50 index candles enter this run. Freeze commit 5916464 records the selections and [evaluation plan](reports/003/plan.md). The ₹60 round trip applies to a separate one-lot options execution question. No rupee fee was converted into spot points.
 
 Across 1,969 complete dates, 25,893 active configurations and three frozen mixes, the 6R pair generated 241 entries, +108.76R and 11.64R drawdown. Three winners controlled the sign of the final two years. The separate annual reselection exercise earned +34.92R across five years. A 3R target was less dependent on large winners recently. That comparison was exploratory. Preserve the original pair and compare the two targets prospectively, without selecting on the same years again.
+
+## 004 - Fixed 2R longs and variable short targets
+
+[Study 004](reports/004/results.md) replayed the 241 original spot entries and stops. Of 17 fixed short targets, 3R ranked highest by 2019–24 cumulative R divided by maximum drawdown. The 2R long and 3R short combination returned +85.43R across eight years versus +108.76R originally. It retained +4.03R in 2025–26 after removing its three best trades. The later period had already been studied. Treat this as an exploratory alternative for forward comparison.

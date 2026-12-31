@@ -2,7 +2,11 @@
 
 Research on drawing 15-minute ranges and identifying failed breaks. Offline research only. No order placement.
 
-## Latest study · Nifty 50 spot only
+## Latest study · Different targets for longs and shorts
+
+[Study 004](reports/004/results.md) holds longs at 2R. A 3R short target gave the highest development return relative to drawdown. Across 241 spot entries this produced +85.43R, including +13.03R in 2025–26. [Trade comparison](reports/004/trades.tsv)
+
+## Study 003 · Nifty 50 spot only
 
 [Full analysis](reports/003/results.md) · [Exact range rules](reports/003/rules.md) · [Calendar](reports/003/calendar.md) · [Charts](reports/003/charts.md) · [Portable HTML](reports/003/nifty-spot.html)
 
