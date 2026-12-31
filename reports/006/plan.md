@@ -1,0 +1,10 @@
+# 006 · Deciding between 3R and 6R before entry
+
+The 2019–26 results for constant targets are already known. This is exploratory. Lock this procedure before examining the conditional results.
+
+1. Reproduce the study 003 pair. Keep all 241 entries, initial stops and timed exits. Replay 2R, 3R and 6R using one-minute spot candles. Primary question from study 005 keeps longs at 2R and varies shorts. Also run a separate comparison allowing both sides to choose 3R or 6R. Report confirmed breakouts separately from failed breaks.
+2. Use just one yes/no question at a time. Use the known next entry time, setup type and information through the last completed 15-minute candle. Test each question in both directions. No entry fill, future extreme or outcome can enter the decision.
+3. Test entry before noon IST, confirmed vs failed break, box width at most 4 frozen ATR, at least three visits to the breached edge, four-bar pre-box push aligned with the trade, last bar body at least half its range in the trade direction, close in the directional outer quarter, prior four bars' net move aligned, close favourable vs today's open, current ATR above frozen ATR, and signal close within one frozen ATR of the planned stop. Last-bar zero ranges fail both candle tests.
+4. Rank eligible one-question rules and the two constants by total R in 2019–24, breaking ties in favour of constants then listed order. For the short study use shorts only to select. Each branch needs 20 entries and four trades with different 3R and 6R outcomes in training. Compare on 2025–26 without changing the choice. The entire eight-year figure includes rule selection years.
+5. As a second check, repeat selection each January in 2022–26 using only earlier years, and compare the joined five years with constants on those same entries. Show paired three-month block bootstrap ranges for differences from constants and do not interpret them as adjusted for selection. Report drawdown from the running cumulative R peak including starting zero.
+6. Separately test the [range lesson](../007/plan.md). Keep these entries out of the target comparison.
