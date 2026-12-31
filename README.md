@@ -2,7 +2,11 @@
 
 Research on drawing 15-minute ranges and identifying failed breaks. Offline research only. No order placement.
 
-## Latest study · Different targets for longs and shorts
+## Latest study · 2R longs and 6R shorts
+
+[Study 005](reports/005/results.md) returned +96.92R across 241 Nifty 50 spot entries. Extending shorts from 3R to 6R added 11.49R overall but cost 6.16R in 2025–26. [Monthly results](reports/005/months.tsv)
+
+## Study 004 · Different targets for longs and shorts
 
 [Study 004](reports/004/results.md) holds longs at 2R. A 3R short target gave the highest development return relative to drawdown. Across 241 spot entries this produced +85.43R, including +13.03R in 2025–26. [Trade comparison](reports/004/trades.tsv)
 

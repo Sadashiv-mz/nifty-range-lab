@@ -25,3 +25,7 @@ Across 1,969 complete dates, 25,893 active configurations and three frozen mixes
 ## 004 - Fixed 2R longs and variable short targets
 
 [Study 004](reports/004/results.md) replayed the 241 original spot entries and stops. Of 17 fixed short targets, 3R ranked highest by 2019–24 cumulative R divided by maximum drawdown. The 2R long and 3R short combination returned +85.43R across eight years versus +108.76R originally. It retained +4.03R in 2025–26 after removing its three best trades. The later period had already been studied. Treat this as an exploratory alternative for forward comparison.
+
+## 005 - What changed with 2R longs and 6R shorts?
+
+[Study 005](reports/005/results.md) isolates the 6R short row from study 004. It returned +96.92R on 241 entries over 2019–26. Seven shorts that won at 3R became losses. Lowering longs from 6R to 2R cost 11.84R without increasing the number of wins. Keep both short targets for comparison on future sessions because the advantage reversed in 2025–26.
